@@ -7,8 +7,7 @@
     display: block;
     width: min(100% - 40px, 1920px);
     margin: 0 auto;
-    height: 420px;
-    /* altura mais baixa e comercial */
+    height: 420px; /* altura mais baixa e comercial */
     overflow: hidden;
     border-radius: 0;
 }

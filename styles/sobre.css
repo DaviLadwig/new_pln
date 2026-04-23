@@ -1,187 +1,228 @@
-.about-planotopo {
-    padding: 90px 0;
+.about-refined {
+    padding: 100px 0;
     background: #ffffff;
 }
 
-.about-planotopo__grid {
+.about-refined__grid {
     display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
     align-items: center;
-    gap: 54px;
 }
 
-.about-planotopo__tag {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 36px;
-    padding: 0 14px;
-    border-radius: 999px;
-    background: rgba(151, 201, 49, 0.12);
-    color: #234f73;
+/* TAG */
+.about-refined__tag {
+    display: inline-block;
+    margin-bottom: 14px;
     font-size: 13px;
     font-weight: 800;
+    color: #234f73;
+    background: rgba(151, 201, 49, 0.15);
+    padding: 6px 12px;
+    border-radius: 999px;
+}
+
+/* TÍTULO */
+.about-refined__content h2 {
+    font-size: clamp(2.2rem, 3vw, 3.4rem);
+    line-height: 1.1;
+    font-weight: 900;
+    color: #111;
     margin-bottom: 18px;
 }
 
-.about-planotopo__content h2 {
-    margin: 0 0 22px;
-    font-size: clamp(2rem, 3.2vw, 3.4rem);
-    line-height: 1.08;
-    color: #121212;
-    font-weight: 900;
-    letter-spacing: -1.4px;
-    max-width: 760px;
-}
-
-.about-planotopo__content h2 span {
-    color: #234f73;
-}
-
-.about-planotopo__content p {
-    margin: 0 0 16px;
-    font-size: 1.03rem;
-    line-height: 1.8;
-    color: #5b6672;
-    max-width: 690px;
-}
-
-.about-planotopo__features {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin: 28px 0 30px;
-}
-
-.about-feature {
-    min-width: 170px;
-    padding: 16px 18px;
-    border-radius: 18px;
-    background: #f7f9fb;
-    border: 1px solid #e5ebf1;
-}
-
-.about-feature strong {
-    display: block;
-    margin-bottom: 6px;
-    font-size: 1.25rem;
-    font-weight: 900;
+.about-refined__content h2 span {
     color: #97c931;
 }
 
-.about-feature span {
-    font-size: 0.94rem;
-    color: #4f5c69;
-    font-weight: 600;
+/* LINHA DECORATIVA */
+.about-refined__line {
+    width: 60px;
+    height: 4px;
+    background: #97c931;
+    margin-bottom: 22px;
+    border-radius: 4px;
 }
 
-.about-planotopo__actions {
+/* TEXTO */
+.about-refined__content p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #5a6572;
+    margin-bottom: 16px;
+    max-width: 520px;
+}
+
+/* CTA */
+.about-refined__cta {
+    margin-top: 26px;
     display: flex;
-    flex-wrap: wrap;
     gap: 14px;
 }
 
-.about-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 52px;
-    padding: 0 22px;
-    border-radius: 12px;
-    text-decoration: none;
-    font-size: 0.96rem;
-    font-weight: 800;
-    transition: 0.25s ease;
-}
-
-.about-btn--primary {
+.btn-primary {
     background: #97c931;
-    color: #ffffff;
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.25s;
 }
 
-.about-btn--primary:hover {
+.btn-primary:hover {
     background: #82b11f;
     transform: translateY(-2px);
 }
 
-.about-btn--secondary {
-    border: 1px solid #d9e2ea;
-    background: #ffffff;
-    color: #234f73;
-}
-
-.about-btn--secondary:hover {
-    background: #234f73;
-    border-color: #234f73;
-    color: #ffffff;
-    transform: translateY(-2px);
-}
-
-.about-planotopo__image-box {
-    position: relative;
-    overflow: hidden;
+.btn-outline {
+    border: 1px solid #d6dee6;
+    padding: 14px 22px;
     border-radius: 10px;
-    background: linear-gradient(135deg, #234f73, #1c405d);
-    min-height: 540px;
-    box-shadow: 0 24px 60px rgba(24, 56, 83, 0.16);
+    color: #234f73;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s;
 }
 
-.about-planotopo__image-box img {
+.btn-outline:hover {
+    background: #234f73;
+    color: #fff;
+    border-color: #234f73;
+}
+
+/* IMAGEM */
+.about-refined__grid {
+    display: grid;
+    grid-template-columns: 0.65fr 1.05fr;
+    gap: 42px;
+    align-items: center;
+}
+
+.about-refined__content {
+    max-width: 560px;
+}
+
+.about-refined__image {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.about-refined__frame--wide {
+    width: 100%;
+    padding: 18px;
+    border-radius: 28px;
+    background: #f7f7f7;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.08);
+}
+
+.about-refined__shape--wide {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    background: #dfeef8;
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+}
+
+.about-refined__shape--wide img {
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
+/* BADGE */
+.about-refined__badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: #ffffff;
+    padding: 14px 18px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.about-refined__badge strong {
+    display: block;
+    font-size: 1.4rem;
+    color: #97c931;
+    font-weight: 900;
+}
+
+.about-refined__badge span {
+    font-size: 0.9rem;
+    color: #5a6572;
+}
+
+/* RESPONSIVO */
 @media (max-width: 1024px) {
-    .about-planotopo__grid {
+    .about-refined__grid {
         grid-template-columns: 1fr;
-        gap: 34px;
+        gap: 40px;
     }
 
-    .about-planotopo__image {
+    .about-refined__image {
         order: -1;
     }
 
-    .about-planotopo__image-box {
-        min-height: 380px;
+    .about-refined__image-box {
+        min-height: 360px;
     }
 }
 
 @media (max-width: 768px) {
-    .about-planotopo {
-        padding: 64px 0;
+    .about-refined {
+        padding: 70px 0;
     }
 
-    .about-planotopo__content h2 {
-        margin-bottom: 18px;
+    .about-refined__content h2 {
+        font-size: 2rem;
     }
 
-    .about-planotopo__content p {
-        font-size: 0.97rem;
-        line-height: 1.75;
-    }
-
-    .about-planotopo__features {
-        gap: 12px;
-        margin: 22px 0 24px;
-    }
-
-    .about-feature {
-        width: 100%;
-        min-width: unset;
-    }
-
-    .about-planotopo__actions {
+    .about-refined__cta {
         flex-direction: column;
     }
 
-    .about-btn {
+    .btn-primary,
+    .btn-outline {
         width: 100%;
+        text-align: center;
+    }
+}
+
+
+/*image sobre*/
+@media (max-width: 1024px) {
+    .about-refined__grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
     }
 
-    .about-planotopo__image-box {
-        min-height: 280px;
-        border-radius: 22px;
+    .about-refined__content {
+        max-width: 100%;
+    }
+
+    .about-refined__image {
+        justify-content: center;
+    }
+
+    .about-refined__shape--wide {
+        height: 340px;
+        clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-refined__frame--wide {
+        padding: 12px;
+        border-radius: 20px;
+    }
+
+    .about-refined__shape--wide {
+        height: 220px;
+        clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%);
     }
 }

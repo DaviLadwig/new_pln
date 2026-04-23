@@ -69,3 +69,20 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 observer.observe(statsSection);
+
+//FAQ=======================================================================================================
+const premiumFaqItems = document.querySelectorAll('.faq-premium__item');
+
+premiumFaqItems.forEach(item => {
+    const button = item.querySelector('.faq-premium__question');
+
+    button.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+
+        premiumFaqItems.forEach(faq => faq.classList.remove('active'));
+
+        if (!isActive) {
+            item.classList.add('active');
+        }
+    });
+});
