@@ -1,0 +1,196 @@
+:root {
+    --pt-blue: #234f73;
+    --pt-blue-dark: #1b3d59;
+    --pt-green: #97c931;
+    --pt-green-dark: #82b31f;
+    --pt-white: #ffffff;
+    --pt-black: #111111;
+    --pt-gray: #9b9ea4;
+}
+
+.container {
+    width: min(100% - 40px, 1280px);
+    margin: 0 auto;
+}
+
+.hero-rental {
+    position: relative;
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-image: url("/images/banners-desk.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-rental__overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg,
+            rgba(51, 115, 35, 0.78) 0%,
+            rgba(35, 79, 115, 0.68) 35%,
+            rgba(35, 79, 115, 0.52) 100%),
+        linear-gradient(180deg,
+            rgba(151, 201, 49, 0.10) 0%,
+            rgba(27, 61, 89, 0.10) 100%);
+}
+
+.hero-rental__content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 0 50px;
+}
+
+.hero-rental__title {
+    margin: 0 0 28px;
+    color: var(--pt-white);
+    font-size: clamp(2.3rem, 4vw, 4.4rem);
+    line-height: 1.05;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: -1.6px;
+}
+
+.hero-rental__title span {
+    display: inline-block;
+    margin-left: 10px;
+    color: var(--pt-white);
+    font-weight: 500;
+}
+
+.hero-rental__search-box {
+    width: 100%;
+    max-width: 920px;
+}
+
+.hero-rental__tabs {
+    display: flex;
+    align-items: stretch;
+    width: fit-content;
+}
+
+.hero-rental__tab {
+    min-width: 162px;
+    height: 60px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--pt-white);
+    background: #9ea1a8;
+    transition: 0.25s ease;
+}
+
+.hero-rental__tab.active {
+    background: var(--pt-green);
+    color: var(--pt-white);
+}
+
+.hero-rental__tab:hover {
+    filter: brightness(0.97);
+}
+
+.hero-rental__form {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    background: var(--pt-white);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+
+.hero-rental__form input {
+    flex: 1;
+    height: 78px;
+    border: none;
+    outline: none;
+    padding: 0 34px;
+    font-size: 1.05rem;
+    color: #4e5560;
+    background: var(--pt-white);
+}
+
+.hero-rental__form input::placeholder {
+    color: #8e949c;
+}
+
+.hero-rental__form button {
+    width: 82px;
+    border: none;
+    background: var(--pt-black);
+    color: var(--pt-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.hero-rental__form button:hover {
+    background: var(--pt-green);
+}
+
+.hero-rental__form button svg {
+    width: 28px;
+    height: 28px;
+}
+
+/* responsivo */
+@media (max-width: 768px) {
+    .container {
+        width: min(100% - 24px, 1280px);
+    }
+
+    .hero-rental {
+        min-height: 420px;
+        background-position: center;
+    }
+
+    .hero-rental__content {
+        padding: 50px 0 40px;
+        align-items: stretch;
+    }
+
+    .hero-rental__title {
+        text-align: center;
+        font-size: clamp(2rem, 8vw, 2.8rem);
+        margin-bottom: 22px;
+    }
+
+    .hero-rental__search-box {
+        max-width: 100%;
+    }
+
+    .hero-rental__tabs {
+        width: 100%;
+    }
+
+    .hero-rental__tab {
+        flex: 1;
+        min-width: unset;
+        height: 52px;
+        font-size: 0.95rem;
+    }
+
+    .hero-rental__form input {
+        height: 64px;
+        padding: 0 18px;
+        font-size: 0.95rem;
+    }
+
+    .hero-rental__form button {
+        width: 68px;
+    }
+
+    .hero-rental__form button svg {
+        width: 24px;
+        height: 24px;
+    }
+}
