@@ -1,0 +1,148 @@
+.instagram-section {
+    padding: 90px 0;
+    background: #050505;
+    color: #fff;
+}
+
+.instagram-section__header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 44px;
+}
+
+.instagram-section__header span {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(151, 201, 49, 0.15);
+    color: #97c931;
+    font-weight: 800;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.instagram-section__header h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    margin-bottom: 14px;
+    font-weight: 900;
+}
+
+.instagram-section__header p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 20px;
+}
+
+.instagram-section__header a {
+    background: #97c931;
+    padding: 12px 22px;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+/* GRID */
+.instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(260px, 360px));
+    justify-content: center;
+    gap: 28px;
+}
+
+.insta-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    height: auto;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #111;
+    display: block;
+}
+
+.insta-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* botão play */
+.insta-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 55%);
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 22px;
+}
+
+.insta-overlay i {
+    width: 58px;
+    height: 58px;
+    background: #97c931;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.7rem;
+}
+
+.insta-card:hover video {
+    transform: scale(1.04);
+    transition: 0.35s ease;
+}
+
+/* HOVER */
+.insta-card:hover video {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/*botão mligar e desligar audio*/
+.insta-sound {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 5;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: 0.25s ease;
+}
+
+.insta-sound:hover {
+    background: #97c931;
+    transform: scale(1.06);
+}
+
+/* RESPONSIVO */
+@media (max-width: 1100px) {
+    .instagram-grid {
+        grid-template-columns: repeat(3, minmax(220px, 300px));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .instagram-grid {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .insta-card {
+        border-radius: 24px;
+    }
+}

@@ -1,0 +1,130 @@
+.support-cta {
+    padding: 96px 0;
+    background: #ffffff;
+}
+
+.support-cta__grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.support-cta__content span {
+    display: inline-flex;
+    margin-bottom: 18px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(151, 201, 49, 0.14);
+    color: #234f73;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.support-cta__content h2 {
+    margin: 0 0 18px;
+    max-width: 560px;
+    font-size: clamp(2.2rem, 3.4vw, 3.7rem);
+    line-height: 1.04;
+    font-weight: 900;
+    letter-spacing: -1.4px;
+    color: #111111;
+}
+
+.support-cta__content p {
+    margin: 0;
+    max-width: 500px;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #5d6670;
+}
+
+.support-cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.support-btn {
+    min-height: 54px;
+    padding: 0 22px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 0.96rem;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.support-btn--primary {
+    background: #234f73;
+    color: #ffffff;
+}
+
+.support-btn--primary:hover {
+    background: #193b57;
+    transform: translateY(-2px);
+}
+
+.support-btn--secondary {
+    background: #ffffff;
+    color: #234f73;
+    border: 1px solid #dce5ed;
+}
+
+.support-btn--secondary:hover {
+    background: #97c931;
+    border-color: #97c931;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.support-cta__image {
+    height: 520px;
+    border-radius: 34px;
+    overflow: hidden;
+    box-shadow: 0 28px 70px rgba(16, 35, 56, 0.14);
+}
+
+.support-cta__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* responsivo */
+@media (max-width: 1024px) {
+    .support-cta__grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .support-cta__image {
+        order: -1;
+        height: 380px;
+    }
+}
+
+@media (max-width: 640px) {
+    .support-cta {
+        padding: 68px 0;
+    }
+
+    .support-cta__image {
+        height: 300px;
+        border-radius: 24px;
+    }
+
+    .support-cta__actions {
+        flex-direction: column;
+    }
+
+    .support-btn {
+        width: 100%;
+    }
+}

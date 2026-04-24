@@ -86,3 +86,31 @@ premiumFaqItems.forEach(item => {
         }
     });
 });
+
+/*
+BOTÃO LIGAR E DESLIGAR AUDIO
+*/
+
+const soundButtons = document.querySelectorAll('.insta-sound');
+
+soundButtons.forEach(button => {
+    button.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+
+        const card = button.closest('.insta-card');
+        const video = card.querySelector('video');
+        const icon = button.querySelector('i');
+
+        video.muted = !video.muted;
+
+        if (video.muted) {
+            icon.className = 'bi bi-volume-mute-fill';
+            button.setAttribute('aria-label', 'Ativar áudio');
+        } else {
+            icon.className = 'bi bi-volume-up-fill';
+            button.setAttribute('aria-label', 'Desativar áudio');
+            video.play();
+        }
+    });
+});
