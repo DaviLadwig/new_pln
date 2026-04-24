@@ -9,7 +9,7 @@
     align-items: center;
     min-height: 1 10px;
     padding: 34px 40px;
-    border-radius: 5px;
+    border-radius: 10px;
     background: linear-gradient(90deg, #2347a0 0%, #234f73 100%);
     box-shadow: 0 18px 40px rgba(21, 55, 102, 0.14);
 }

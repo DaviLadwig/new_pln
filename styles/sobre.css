@@ -24,7 +24,7 @@
 
 /* TÍTULO */
 .about-refined__content h2 {
-    font-size: clamp(2.2rem, 3vw, 3.4rem);
+    font-size: clamp(2rem, 3vw, 3.4rem);
     line-height: 1.1;
     font-weight: 900;
     color: #111;

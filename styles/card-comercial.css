@@ -14,6 +14,7 @@
     grid-template-columns: 1fr 0.95fr;
     min-height: 420px;
     overflow: hidden;
+    border-radius: 10px;
     background: #000000;
 }
 
@@ -35,7 +36,7 @@
     align-items: flex-start;
     justify-content: flex-start;
     padding: 34px 36px 28px;
-    background: #050505;
+    background: #0b2942;
     color: #ffffff;
 }
 

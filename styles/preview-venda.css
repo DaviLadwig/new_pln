@@ -20,7 +20,7 @@
 }
 
 .sale-preview__top h2 span {
-    color: #97c931;
+    color: #e51619;
     font-size: 0.95em;
     line-height: 1;
 }
@@ -72,7 +72,7 @@
 
 .sale-card {
     background: #ffffff;
-    border: 1px solid #e3e3e3;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
     min-height: 100%;
@@ -158,10 +158,11 @@
     font-size: 1rem;
     font-weight: 800;
     transition: 0.25s ease;
+    border-radius: 0 0 10px 10px;
 }
 
 .sale-card__button:hover {
-    background: #86bf15;
+    background: #47c90f;
 }
 
 .sale-preview__footer {
@@ -255,28 +256,3 @@
         width: 100%;
     }
 }
-
-
-/*
-SCRIPT PARA FUNCIONAR AS ABAS:
-
-const saleTabs = document.querySelectorAll('.sale-tab');
-const saleCards = document.querySelectorAll('.sale-card');
-
-saleTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-        saleTabs.forEach(btn => btn.classList.remove('active'));
-        tab.classList.add('active');
-
-        const category = tab.dataset.saleTab;
-
-        saleCards.forEach(card => {
-            if (card.dataset.saleCategory === category) {
-                card.style.display = 'flex';
-            } else {
-                card.style.display = 'none';
-            }
-        });
-    });
-});
-*/
